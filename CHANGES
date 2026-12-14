@@ -1,0 +1,8 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 (BIDS 1.11.0) curation of the MNI NIHPD Objective 1
+    symmetric pediatric templates (4.5 to 18.5 years, 6 cohorts) from official
+    `nihpd_sym_all_nifti.zip` (`LicenseRef-HPND-MNI`).
+  - Added 1 mm (`res-1`) and 2 mm (`res-2`) T1w, T2w, PD averages (scaled `int16`),
+    brain masks (unscaled `uint8`), and tissue probability maps (`float32`, clamped
+    strictly to `[0.0, 1.0]`).
+  - Generated `tpl-MNIPediatricSym_cohorts.tsv` and `tpl-MNIPediatricSym_cohorts.json`.
